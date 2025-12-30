@@ -21,7 +21,7 @@ A Playwright-based automation tool for e-commerce checkout flows. Currently conf
 1.  **Clone the repository**:
 
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/YuvamBh/AutoCheckout.git
     cd autoCheckout
     ```
 
