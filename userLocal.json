@@ -1,0 +1,32 @@
+{
+  "shippingAddress": {
+    "firstName": "",
+    "lastName": "",
+    "email": "",
+    "phone": "",
+    "address1": "",
+    "address2": "",
+    "city": "",
+    "state": "",
+    "zipCode": "",
+    "country": ""
+  },
+  "paymentDetails": {
+    "cardNumber": "",
+    "expiryMonth": "",
+    "expiryYear": "",
+    "cvv": "",
+    "cardholderName": ""
+  },
+  "preferences": {
+  "preferredSize": "S",
+  "fallbackSize": "L",
+  "preferredLength": "Regular",
+  "fallbackLength": "Short"
+},
+  "settings": {
+    "headless": false,
+    "autoSubmit": true,
+    "waitTime": 3000
+  }
+}
